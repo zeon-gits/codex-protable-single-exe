@@ -63,18 +63,18 @@ pwsh -File .\scripts\Test-Package.ps1
 
 ## 当前验证状态
 
-更新时间：2026-12-18T05:18:58.923Z（UTC）。
+更新时间：2026-12-21T05:36:47.867Z（UTC）。
 
-本次 Windows 构建结果：**成功**；运行 #65，第 1 次尝试，触发方式：schedule。
+本次 Windows 构建结果：**成功**；运行 #68，第 1 次尝试，触发方式：schedule。
 
-- [构建日志与 Artifacts](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50231101709)
-- 构建提交：`9066ecdd1ef2cc79e57490d480809e1a59ed2498`
+- [构建日志与 Artifacts](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50736376039)
+- 构建提交：`3a2c72704187f2b7090926cbf4346e5d23730d1d`
 - 官方包下载、签名验证与 EXE 编译：成功
 - 内嵌包校验、完整解压逐文件比对与损坏检测：成功
 - EXE artifact 上传：成功
 - 构建报告上传：成功
-- [单 EXE artifact](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50231101709/artifacts/17197722515)（保留 14 天）
-- [构建报告](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50231101709/artifacts/17197322074)（保留 14 天）
+- [单 EXE artifact](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50736376039/artifacts/17410393143)（保留 14 天）
+- [构建报告](https://github.com/zeon-gits/codex-protable-single-exe/actions/runs/50736376039/artifacts/17410338497)（保留 14 天）
 
 本次已通过封装与解压测试；应用启动、登录、服务及具体功能仍待用户实机验证。
 
